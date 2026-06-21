@@ -2,3 +2,11 @@ node_modules
 dist
 *.local
 .DS_Store
+
+# The 17 — generated memo exports (regenerate via scripts/convert_memo.py)
+build/
+*.pdf
+*.docx
+# Python
+__pycache__/
+*.pyc
